@@ -1,0 +1,10 @@
+# Example configuration for this repo itself
+validators:
+  - name: tests-pass
+    run: node --test test/
+    required: true
+    timeout: 30
+
+  - name: no-syntax-errors
+    run: node --check src/*.js
+    required: true
